@@ -2,6 +2,10 @@
 
 # Release Notes stage-public
 
+## Release 2.8.0
+- compatible with DEMIS-Development-Cluster 5.16.1
+- upgraded validation-service to version 3.0.0
+
 ## Release 2.7.0
 - compatible with DEMIS-Development-Cluster 5.16.1
 - upgraded package for disease to version 6.2.12
