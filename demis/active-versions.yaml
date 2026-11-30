@@ -218,7 +218,7 @@ report-processing-service:
   enabled: true
 validation-service:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
   canary: {}
   chart-name: validation-service-delegation
@@ -227,7 +227,7 @@ validation-service:
   pin-image-digests: false
 validation-service-bedoccupancy:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
     profiles:
       - 6.2.9
@@ -238,7 +238,7 @@ validation-service-bedoccupancy:
   enabled: true
 validation-service-disease:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
     profiles:
       - 6.2.12
@@ -249,7 +249,7 @@ validation-service-disease:
   enabled: true
 validation-service-pathogen:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
     profiles:
       - 6.2.10
@@ -260,7 +260,7 @@ validation-service-pathogen:
   enabled: true
 validation-service-igs:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
     profiles:
       - 5.0.1
@@ -271,7 +271,7 @@ validation-service-igs:
   enabled: true
 validation-service-ars:
   main:
-    version: 2.17.0
+    version: 3.0.0
     weight: 100
     profiles:
       - 1.2.0
