@@ -7,11 +7,6 @@ feature_flags = [
     synchronize_flag_value = false
   },
   {
-    services   = ["certificate-update-service"]
-    flag_name  = "FEATURE_FLAG_KEYCLOAK_CUS_CLIENT"
-    flag_value = true
-  },
-  {
     services   = ["keycloak"]
     flag_name  = "FEATURE_FLAG_TOKEN_EXCHANGE_ENABLED"
     flag_value = true
