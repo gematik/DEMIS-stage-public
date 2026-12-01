@@ -2,6 +2,19 @@
 
 # Release Notes stage-public
 
+## Release 2.9.0
+- compatible with DEMIS-Development-Cluster 5.16.1
+- upgraded services:
+  - hospital-location-service
+  - fhir-storage-service
+  - pseudonymization-service
+  - destination-lookup-service
+  - package-registry
+  - certificate-update-service
+  - keycloak-user-purger
+- activate FEATURE_FLAG_BED_INPUT_TEXTS to make input texts in the bedoccupancy portal accessibility conform
+- activate FEATURE_FLAG_IGS_FUTS_STATIC_RESOURCE_URLS to optimize the value set query in the igs portal
+
 ## Release 2.8.0
 - compatible with DEMIS-Development-Cluster 5.16.1
 - upgraded validation-service to version 3.0.0

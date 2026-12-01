@@ -22,6 +22,11 @@ feature_flags = [
     flag_value = true
   },
   {
+    services   = ["portal-bedoccupancy"]
+    flag_name  = "FEATURE_FLAG_BED_INPUT_TEXTS"
+    flag_value = true
+  },
+  {
     services   = ["portal-pathogen"]
     flag_name  = "FEATURE_FLAG_CORE_SIDENAV"
     flag_value = true
@@ -39,6 +44,11 @@ feature_flags = [
   {
     services   = ["validation-service-ars", "validation-service-igs"]
     flag_name  = "FEATURE_FLAG_FILTERED_ERRORS_AS_WARNINGS_DISABLED"
+    flag_value = true
+  },
+  {
+    services   = ["gateway-igs"]
+    flag_name  = "FEATURE_FLAG_IGS_FUTS_STATIC_RESOURCE_URLS"
     flag_value = true
   },
   {

@@ -1,6 +1,6 @@
 certificate-update-service:
   main:
-    version: 1.10.1
+    version: 1.11.0
     weight: 100
   canary: {}
   deployment-strategy: replace
@@ -29,7 +29,7 @@ gematik-idp:
   enabled: true
 keycloak-user-purger:
   main:
-    version: 1.2.1
+    version: 1.2.2
     weight: 100
   canary: {}
   deployment-strategy: replace
