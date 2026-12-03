@@ -2,6 +2,10 @@
 
 # Release Notes stage-public
 
+## Release 2.9.1
+- upgraded ARE services
+- upgraded report-processing-service
+
 ## Release 2.9.0
 - compatible with DEMIS-Development-Cluster 5.16.1
 - upgraded services:
