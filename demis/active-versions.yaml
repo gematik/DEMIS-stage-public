@@ -211,7 +211,7 @@ pseudonymization-storage-service:
   enabled: true
 report-processing-service:
   main:
-    version: 2.4.1
+    version: 2.5.0
     weight: 100
   canary: {}
   deployment-strategy: canary
