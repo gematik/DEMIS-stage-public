@@ -92,7 +92,7 @@ futs-ars:
   enabled: true
 gateway-igs:
   main:
-    version: 1.5.2
+    version: 1.5.3
     weight: 100
   canary: {}
   deployment-strategy: canary
@@ -106,7 +106,7 @@ hospital-location-service:
   enabled: true
 igs-service:
   main:
-    version: 1.6.1
+    version: 1.7.0
     weight: 100
   canary: {}
   deployment-strategy: canary
@@ -328,14 +328,14 @@ notification-routing-data:
   enabled: true
 ars-service:
   main:
-    version: 1.7.1
+    version: 1.8.0
     weight: 100
   canary: {}
   deployment-strategy: canary
   enabled: true
 ars-purger:
   main:
-    version: 1.7.0
+    version: 1.8.0
     weight: 100
   canary: {}
   deployment-strategy: replace
@@ -350,7 +350,7 @@ kyverno-admission-policies:
   pin-image-digests: false
 surveillance-pseudonym-service-ars:
   main:
-    version: 1.2.2
+    version: 1.2.3
     weight: 100
   canary: {}
   chart-name: surveillance-pseudonym-service
@@ -358,7 +358,7 @@ surveillance-pseudonym-service-ars:
   enabled: true
 surveillance-pseudonym-purger-ars:
   main:
-    version: 1.2.2
+    version: 1.2.3
     weight: 100
   canary: {}
   chart-name: surveillance-pseudonym-purger

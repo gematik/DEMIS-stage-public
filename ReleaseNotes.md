@@ -2,6 +2,17 @@
 
 # Release Notes stage-public
 
+## Release 2.9.2
+- compatible with DEMIS-Development-Cluster 5.16.1
+- upgraded services:
+  - igs-service
+  - gateway-igs
+  - ars-service
+  - surveillance-pseudonymization-service
+  - secure-message-gateway
+  - bulk-inbound-service
+  - waf-service
+
 ## Release 2.9.1
 - upgraded ARE services
 - upgraded report-processing-service

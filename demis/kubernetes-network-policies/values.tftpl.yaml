@@ -6,7 +6,7 @@ idm:
 demis:
   enabled: true
   local:
-    # If active, allows the services to access the minio instance
+    # If active, allows the services to access the object-storage-service instance (S3)
     oss:
       enabled: true
 
