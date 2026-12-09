@@ -27,8 +27,18 @@ feature_flags = [
     flag_value = true
   },
   {
+    services   = ["pdfgen-service"]
+    flag_name  = "FEATURE_FLAG_BED_PDF_ADAPTATION"
+    flag_value = true
+  },
+  {
     services   = ["portal-pathogen"]
     flag_name  = "FEATURE_FLAG_CORE_SIDENAV"
+    flag_value = true
+  },
+  {
+    services   = ["notification-routing-service"]
+    flag_name  = "FEATURE_FLAG_DEFAULT_COUNTRY_FOR_ROUTING"
     flag_value = true
   },
   {
@@ -42,8 +52,23 @@ feature_flags = [
     flag_value = true
   },
   {
+    services   = ["portal-pathogen"]
+    flag_name  = "FEATURE_FLAG_FILTERABLE_PATHOGEN"
+    flag_value = true
+  },
+  {
     services   = ["validation-service-ars", "validation-service-igs"]
     flag_name  = "FEATURE_FLAG_FILTERED_ERRORS_AS_WARNINGS_DISABLED"
+    flag_value = true
+  },
+  {
+    services   = ["notification-processing-service"]
+    flag_name  = "FEATURE_FLAG_FILTER_INVALID_XML_CODEPOINTS"
+    flag_value = true
+  },
+  {
+    services   = ["portal-disease", "portal-pathogen", "portal-shell"]
+    flag_name  = "FEATURE_FLAG_FOLLOW_UP_7_3"
     flag_value = true
   },
   {
@@ -52,8 +77,18 @@ feature_flags = [
     flag_value = true
   },
   {
+    services   = ["portal-disease", "portal-pathogen", "portal-shell"]
+    flag_name  = "FEATURE_FLAG_NON_NOMINAL_NOTIFICATION"
+    flag_value = true
+  },
+  {
     services   = ["notification-processing-service"]
-    flag_name  = "FEATURE_FLAG_NBL_FOR_NOTBYNAME_ENABLED"
+    flag_name  = "FEATURE_FLAG_NOTIFICATIONS_7_3"
+    flag_value = true
+  },
+  {
+    services   = ["pdfgen-service"]
+    flag_name  = "FEATURE_FLAG_PDF_SECOND_PAGE_DEFAULT_VALUE"
     flag_value = true
   },
   {
@@ -100,6 +135,11 @@ feature_flags = [
   {
     services   = ["igs-service"]
     flag_name  = "FEATURE_FLAG_USE_OBJECT_STORAGE_SERVICE_SECRET"
+    flag_value = true
+  },
+  {
+    services   = ["futs-ars", "futs-bedoccupancy", "futs-disease", "futs-igs", "futs-pathogen", "pdfgen-service"]
+    flag_name  = "FEATURE_FLAG_WITHOUT_DATE_FIELDS_7_3"
     flag_value = true
   }
 ]

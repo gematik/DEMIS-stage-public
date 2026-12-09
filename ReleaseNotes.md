@@ -2,6 +2,23 @@
 
 # Release Notes stage-public
 
+## Release 2.10.0
+- compatible with DEMIS-Development-Cluster 5.16.1
+- upgraded services:
+  - pdf-gen
+  - notification-gateway
+  - notification-processing-service
+  - notification-routing-service
+  - fhir-ui-data-model-translation-service
+  - lifecycle-validation-service
+  - portal-pathogen
+- activate FEATURE_FLAG_WITHOUT_DATE_FIELDS_7_3, FEATURE_FLAG_NOTIFICATIONS_7_3, FEATURE_FLAG_FOLLOW_UP_7_3, FEATURE_FLAG_NON_NOMINAL_NOTIFICATION to enable new features for §7.3 notifications
+- activate FEATURE_FLAG_PDF_SECOND_PAGE_DEFAULT_VALUE to enables default value for birthdate, postal code and lab order id in pdf second page
+- activate FEATURE_FLAG_BED_PDF_ADAPTATION to enable new bedoccupancy pdf layout
+- activate FEATURE_FLAG_FILTER_INVALID_XML_CODEPOINTS to enable pre-encryption filtering of invalid XML code points
+- activate FEATURE_FLAG_DEFAULT_COUNTRY_FOR_ROUTING, so if no country is specified in the addresses of an affected person, Germany shall be assumed as the default country.
+- activate FEATURE_FLAG_FILTERABLE_PATHOGEN to enable the new filterable select from portal-core for previous select- and autocomplete-fields
+  
 ## Release 2.9.2
 - compatible with DEMIS-Development-Cluster 5.16.1
 - upgraded services:
