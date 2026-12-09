@@ -33,6 +33,16 @@ config_options = [
     option_value = true
   },
   {
+    services     = ["validation-service-bedoccupancy", "validation-service-disease", "validation-service-pathogen"]
+    option_name  = "CONFIG_OPTION_CUSTOM_QUANTITY_VALIDATOR_ENABLED"
+    option_value = true
+  },
+  {
+    services     = ["validation-service-bedoccupancy", "validation-service-disease", "validation-service-pathogen"]
+    option_name  = "CONFIG_OPTION_CUSTOM_REGEX_VALIDATOR_ENABLED"
+    option_value = true
+  },
+  {
     services                 = ["pdfgen-service"]
     option_name              = "CONFIG_OPTION_PDF_WATERMARK"
     option_value             = "stage-public"
