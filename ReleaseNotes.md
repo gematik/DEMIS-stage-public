@@ -2,6 +2,11 @@
 
 # Release Notes stage-public
 
+## Release 2.11.0
+- compatible with DEMIS-Development-Cluster 5.16.1
+- upgraded package for disease to version 6.3.1
+- upgraded package for pathogen to version 6.3.0
+
 ## Release 2.10.0
 - compatible with DEMIS-Development-Cluster 5.16.1
 - upgraded services:
