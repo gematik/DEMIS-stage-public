@@ -51,7 +51,7 @@ futs-disease:
     version: 2.8.3
     weight: 100
     profiles:
-      - 6.2.12
+      - 6.3.1
   canary: {}
   synchronize-profiles: false
   chart-name: futs
@@ -62,7 +62,7 @@ futs-pathogen:
     version: 2.8.3
     weight: 100
     profiles:
-      - 6.2.10
+      - 6.3.0
   canary: {}
   synchronize-profiles: false
   chart-name: futs
@@ -241,7 +241,7 @@ validation-service-disease:
     version: 3.0.0
     weight: 100
     profiles:
-      - 6.2.12
+      - 6.3.1
   canary: {}
   synchronize-profiles: false
   chart-name: validation-service
@@ -252,7 +252,7 @@ validation-service-pathogen:
     version: 3.0.0
     weight: 100
     profiles:
-      - 6.2.10
+      - 6.3.0
   canary: {}
   synchronize-profiles: false
   chart-name: validation-service
